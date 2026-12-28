@@ -1,0 +1,34 @@
+House Garweid
+(c) 2026 jenoe22 (https://github.com/jenoe22)
+
+Grafik, Texte, Ton, Video und Hausmodell:
+  Creative Commons Namensnennung - Nicht kommerziell 4.0 International (CC BY-NC 4.0)
+  https://creativecommons.org/licenses/by-nc/4.0/deed.de
+
+Programmcode:
+  PolyForm Noncommercial License 1.0.0
+  https://polyformproject.org/licenses/noncommercial/1.0.0
+  Required Notice: Copyright 2026 jenoe22 (https://github.com/jenoe22)
+
+Kurz gesagt: Spielen, weitergeben, veraendern und verbessern ist erlaubt, solange "jenoe22"
+genannt wird und kein Geld damit verdient wird. Verbindlich sind die Lizenztexte.
+
+Enthaltene fremde Software:
+  three.js, Copyright 2010-2026 three.js authors, MIT License
+
+  Permission is hereby granted, free of charge, to any person obtaining a copy of this software
+  and associated documentation files (the "Software"), to deal in the Software without
+  restriction, including without limitation the rights to use, copy, modify, merge, publish,
+  distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the
+  Software is furnished to do so, subject to the following conditions:
+
+  The above copyright notice and this permission notice shall be included in all copies or
+  substantial portions of the Software.
+
+  THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING
+  BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+  NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+  DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+  OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+Musik: Volkslieder und Werke von Beethoven, Brahms, Chopin und Schulz, gemeinfrei, vom Spiel erzeugt.

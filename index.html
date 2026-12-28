@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>House Garweid</title>
+<style>
+:root{--t:#cfdacb;--g:#7f9180;--a:#7fb685;--d:#0a0e0b;color-scheme:dark}
+*{box-sizing:border-box}html,body{margin:0;height:100%;overflow:hidden;background:#000;color:var(--t);font:17px/1.5 Georgia,"Times New Roman",serif;user-select:none}
+[hidden]{display:none!important}canvas#c{position:fixed;inset:0;width:100%;height:100%;display:block}
+button,select{font:inherit;color:inherit;background:#a9d8ae14;border:1px solid #a9d8ae38;border-radius:3px;padding:9px 18px;min-height:44px;cursor:pointer}
+button:hover{background:#a9d8ae2b;border-color:var(--a)}:focus-visible{outline:2px solid var(--a);outline-offset:2px}option{background:#121a14}
+#titel{position:fixed;inset:0;display:flex;flex-direction:column;justify-content:flex-end;padding:2vh 5vw 5vh;gap:20px;background:linear-gradient(0deg,#020604e0,#02060470 26%,#02060400 46%),linear-gradient(180deg,#020604b0,#02060400 34%);overflow:auto}
+#titel h1{margin:0 0 auto;font-size:0;line-height:0}#titel h1 canvas{width:min(860px,88vw);height:auto;margin-left:-.4vw}#titel p{margin:0;max-width:46ch;font-size:19px;color:#b9c8b5;text-shadow:0 1px 6px #000}#titel .warn{display:flex;flex-wrap:wrap;gap:2px 22px;align-items:center;max-width:none;font-size:14px;color:#93a591}.warn label{display:flex;gap:9px;align-items:center;min-height:36px;color:#b9c8b5}
+.reihe,#wahl{display:flex;gap:12px;flex-wrap:wrap}#neuS,#weiter{font-size:20px;padding:11px 28px;background:#7fb68526;border-color:var(--a)}
+#lade{width:min(340px,80vw)}#zwischen{position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);width:min(300px,70vw);text-align:center;color:#a6b7a4}#film{position:fixed;inset:0;background:#000;cursor:none}#film video{width:100%;height:100%;object-fit:contain}#film span{position:absolute;right:22px;bottom:18px;font-size:14px;color:#93a591;text-shadow:0 1px 4px #000}a{color:var(--a)}
+#lade i,#zwischen i{display:block;height:2px;background:#a9d8ae2e;margin-top:8px}#balken,#zwischenB{display:block;height:100%;width:0;background:var(--a)}
+.opt{display:flex;flex-wrap:wrap;gap:8px 26px;font-size:15px;color:#a6b7a4}.opt label{display:flex;gap:9px;align-items:center;min-height:36px}input{accent-color:var(--a)}input[type=checkbox]{width:18px;height:18px}select{padding:4px 8px;min-height:34px}
+#hud{position:fixed;inset:0;pointer-events:none;transition:opacity .2s}#hud.aus{opacity:0}
+#punkt{position:absolute;left:50%;top:50%;width:5px;height:5px;margin:-2.5px;border-radius:50%;background:#fff7;transition:.12s}#punkt.an{width:13px;height:13px;margin:-6.5px;background:none;border:2px solid var(--a)}
+#wort{position:absolute;left:0;right:0;top:calc(50% + 22px);text-align:center;font-size:16px;text-shadow:0 1px 4px #000,0 0 12px #000}
+#sag{position:absolute;left:50%;bottom:11vh;transform:translateX(-50%);width:min(680px,88vw);text-align:center;font-size:20px;text-shadow:0 1px 3px #000,0 0 18px #000;opacity:0;transition:opacity .5s}#sag.an{opacity:1}
+#tasche{position:absolute;left:22px;bottom:18px;margin:0;padding:0;list-style:none;font-size:15px;color:#a6b7a4;text-shadow:0 1px 4px #000}#tk{position:absolute;right:22px;bottom:18px;font-size:14px;color:#7f9180;text-shadow:0 1px 4px #000}
+#fenster{position:fixed;inset:0;display:grid;place-items:center;background:#020805b0;padding:16px;overflow:auto}
+.karte{background:#0d1510f2;border:1px solid #a9d8ae2e;padding:26px 30px;width:min(560px,100%);border-radius:4px}.karte.breit{width:min(980px,100%)}.karte h2,.papier h2{margin:0 0 14px;font-weight:400;font-size:27px;line-height:1.2}.karte p{margin:0 0 14px}
+.liste{display:flex;flex-direction:column;gap:8px;margin-bottom:12px}.liste button{text-align:left}.tafel{display:block;max-width:100%;max-height:66vh;margin:0 auto 18px}.tasten{font-size:14px;color:#a6b7a4;margin-top:16px!important;line-height:2.1}kbd{font:600 13px/1 Consolas,monospace;border:1px solid #fff4;border-radius:3px;padding:2px 6px;margin-left:8px}
+.papier{color:#231d18;width:min(520px,100%);padding:38px 42px;background:radial-gradient(circle at 80% 12%,#8a6a3a55,transparent 32%),radial-gradient(circle at 12% 88%,#6b4a2466,transparent 38%),#cfc09b;box-shadow:0 20px 60px #000;transform:rotate(-.7deg);font:19px/1.55 "Segoe Print","Bradley Hand",Georgia,serif}.papier h2{font-size:22px}.papier button{color:#231d18;border-color:#231d1866;background:#231d1812;font-family:Georgia,serif;font-size:16px}
+.pult{background:#1d2122;border:1px solid #4a5052;border-radius:8px;padding:18px 22px;width:310px;font-family:Consolas,monospace}.pult p{margin:0 0 12px;font-size:16px}#anz{background:#06150c;color:#6fe09a;font-size:40px;letter-spacing:.3em;text-align:center;padding:2px 0 2px .3em;margin-bottom:12px;border-radius:3px}#anz.rot{color:#ff6b57}.feld{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-bottom:16px}.feld button{font-size:21px;height:46px;padding:0;background:#8b897d;color:#141414}
+</style></head><body>
+<canvas id="c"></canvas>
+<div id="hud" hidden><div id="punkt"></div><div id="wort"></div><div id="sag" role="status"></div><ul id="tasche"></ul><div id="tk">J Notizbuch, H Tipp, P Pause</div></div>
+<div id="titel"><h1>House Garweid</h1><p>Du wachst in einem Haus auf, in dem seit dreißig Jahren niemand mehr wohnt. Jedenfalls kein Mensch.</p>
+<div id="lade"><span id="ladeT">Das Haus wird geladen</span><i><b id="balken"></b></i></div>
+<div id="wahl" hidden><button id="weiter" hidden>Weiterspielen</button><button id="neuS">Aufwachen</button><button id="einst">Einstellungen</button></div>
+<div class="warn"><span><strong>Achtung: flackerndes Licht, Blitze und schwankendes Bild. Bei Lichtempfindlichkeit (Epilepsie) bitte nicht spielen.</strong> Am besten mit Kopfhörern.</span><label><input type="checkbox" id="tR"> Flackern und Blitze abschwächen</label></div></div>
+<div id="fenster" hidden></div>
+<div id="zwischen" role="status" hidden><span id="zwischenT"></span><i><b id="zwischenB"></b></i></div>
+<script type="application/json" id="pakete">{"basis":{"url":"basis.e4dbf6a2.dat","b":5540832},"keller":{"url":"keller.66a0f394.dat","b":11640543},"erdgeschoss":{"url":"erdgeschoss.3d4919a2.dat","b":14086783},"obergeschoss":{"url":"obergeschoss.2832272b.dat","b":11585673},"dachboden":{"url":"dachboden.9fd29d6b.dat","b":13156108}}</script>
+<script type="module" src="spiel.28e2a821.js"></script></body></html>
