@@ -32,3 +32,6 @@ Enthaltene fremde Software:
   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 Musik: Volkslieder und Werke von Beethoven, Brahms, Chopin und Schulz, gemeinfrei, vom Spiel erzeugt.
+
+Modelle und Oberflaechen im Outro: Poly Haven (https://polyhaven.com), CC0,
+  darunter "Street Rat" von Sean Buckley.
