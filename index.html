@@ -27,9 +27,18 @@ button:hover{background:#a9d8ae2b;border-color:var(--a)}:focus-visible{outline:2
 <div id="hud" hidden><div id="punkt"></div><div id="wort"></div><div id="sag" role="status"></div><ul id="tasche"></ul><div id="tk">J Notizbuch, H Tipp, P Pause</div></div>
 <div id="titel"><h1>House Garweid</h1><p>Du wachst in einem Haus auf, in dem seit dreißig Jahren niemand mehr wohnt. Jedenfalls kein Mensch.</p>
 <div id="lade"><span id="ladeT">Das Haus wird geladen</span><i><b id="balken"></b></i></div>
-<div id="wahl" hidden><button id="weiter" hidden>Weiterspielen</button><button id="neuS">Aufwachen</button><button id="einst">Einstellungen</button></div>
+<div id="wahl" hidden><button id="weiter" hidden>Weiterspielen</button><button id="neuS">Aufwachen</button><button id="einst">Einstellungen</button><button id="spr">English</button></div>
 <div class="warn"><span><strong>Achtung: flackerndes Licht, Blitze und schwankendes Bild. Bei Lichtempfindlichkeit (Epilepsie) bitte nicht spielen.</strong> Am besten mit Kopfhörern.</span><label><input type="checkbox" id="tR"> Flackern und Blitze abschwächen</label></div></div>
 <div id="fenster" hidden></div>
 <div id="zwischen" role="status" hidden><span id="zwischenT"></span><i><b id="zwischenB"></b></i></div>
 <script type="application/json" id="pakete">{"basis":{"url":"basis.e4dbf6a2.dat","b":5540832},"keller":{"url":"keller.66a0f394.dat","b":11640543},"erdgeschoss":{"url":"erdgeschoss.3d4919a2.dat","b":14086783},"obergeschoss":{"url":"obergeschoss.2832272b.dat","b":11585673},"dachboden":{"url":"dachboden.9fd29d6b.dat","b":13156108},"outro":{"url":"outro.7bb92434.mp4","b":19390635}}</script>
-<script type="module" src="spiel.664bf50a.js"></script></body></html>
+<script type="text/plain" id="js-de" data-url="spiel.08501692.js"></script><script type="text/plain" id="js-en" data-url="game.aab6900c.js"></script>
+<script>
+// Sprache: ?lang=en an der Adresse, sonst die letzte Wahl, sonst die des Browsers. Danach laedt das passende Programm.
+{ const K = 'haus-morann-1-s', frage = new URLSearchParams(location.search).get('lang'), gibt = s => s === 'de' || s === 'en'; let s = frage;
+  if (!gibt(s)) try { s = localStorage.getItem(K); } catch { /* ohne Speicher */ } if (!gibt(s)) s = (navigator.languages?.[0] || navigator.language || 'de').toLowerCase().startsWith('de') ? 'de' : 'en';
+  window.__sprache = n => { const u = new URL(location.href); u.searchParams.delete('lang'); try { localStorage.setItem(K,n); } catch { u.searchParams.set('lang',n); } try { history.replaceState(null,'',u); } catch { /* Datei ohne Server */ } location.reload(); };
+  document.documentElement.lang = s; const w = {"J Notizbuch, H Tipp, P Pause":"J Notebook, H Hint, P Pause","Du wachst in einem Haus auf, in dem seit dreißig Jahren niemand mehr wohnt. Jedenfalls kein Mensch.":"You wake up in a house where no one has lived for thirty years. No human, at any rate.","Das Haus wird geladen":"The house is loading","Weiterspielen":"Continue","Aufwachen":"Wake up","Einstellungen":"Settings","Achtung: flackerndes Licht, Blitze und schwankendes Bild. Bei Lichtempfindlichkeit (Epilepsie) bitte nicht spielen.":"Warning: flickering lights, flashes and a swaying picture. Please do not play if you are sensitive to light (epilepsy).","Am besten mit Kopfhörern.":"Best with headphones.","Flackern und Blitze abschwächen":"Reduce flickering and flashes"}; if (s === 'en') { const g = document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT); for (let k; k = g.nextNode();) { const t = k.data.trim(); if (Object.hasOwn(w,t)) k.data = k.data.replace(t,() => w[t]); } }
+  const b = document.querySelector('#spr'); b.textContent = s === 'en' ? 'Deutsch' : 'English'; b.lang = s === 'en' ? 'de' : 'en'; b.onclick = () => window.__sprache(b.lang);
+  const p = document.createElement('script'), da = document.querySelector('#js-'+s); p.type = 'module'; if (da.dataset.url) p.src = da.dataset.url; else p.textContent = da.textContent; document.body.append(p); }
+</script></body></html>

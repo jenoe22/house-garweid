@@ -13,6 +13,11 @@ Programmcode:
 Kurz gesagt: Spielen, weitergeben, veraendern und verbessern ist erlaubt, solange "jenoe22"
 genannt wird und kein Geld damit verdient wird. Verbindlich sind die Lizenztexte.
 
+In English: Graphics, texts, sound, video and house model are licensed under CC BY-NC 4.0
+(https://creativecommons.org/licenses/by-nc/4.0/), the program code under PolyForm Noncommercial 1.0.0.
+You may play, share, change and improve the game as long as "jenoe22" is credited and no money is
+made with it. The licence texts are binding.
+
 Enthaltene fremde Software:
   three.js, Copyright 2010-2026 three.js authors, MIT License
 
