@@ -8,7 +8,7 @@ Grafik, Texte, Ton, Video und Hausmodell:
 Programmcode:
   PolyForm Noncommercial License 1.0.0
   https://polyformproject.org/licenses/noncommercial/1.0.0
-  Required Notice: Copyright 2026 jenoe22 (https://github.com/jenoe22)
+  Required Notice: Copyright 2026-2027 jenoe22 (https://github.com/jenoe22)
 
 Kurz gesagt: Spielen, weitergeben, veraendern und verbessern ist erlaubt, solange "jenoe22"
 genannt wird und kein Geld damit verdient wird. Verbindlich sind die Lizenztexte.
@@ -38,7 +38,7 @@ Enthaltene fremde Software:
 
 Musik: Volkslieder und Werke von Beethoven, Brahms, Chopin und Schulz, gemeinfrei, vom Spiel erzeugt.
 
-Menschen und ihre Schatten: Koerpermodelle aus MakeHuman (https://www.makehumancommunity.org), CC0.
+Koerpermodelle: MakeHuman (https://www.makehumancommunity.org), CC0.
 
-Modelle und Oberflaechen in den Filmen: Poly Haven (https://polyhaven.com), CC0,
+Modelle und Oberflaechen: Poly Haven (https://polyhaven.com), CC0,
   darunter "Street Rat" von Sean Buckley.
