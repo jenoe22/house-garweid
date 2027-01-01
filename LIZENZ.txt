@@ -1,5 +1,5 @@
 House Garweid
-(c) 2026 jenoe22 (https://github.com/jenoe22)
+(c) 2026-2027 jenoe22 (https://github.com/jenoe22)
 
 Grafik, Texte, Ton, Video und Hausmodell:
   Creative Commons Namensnennung - Nicht kommerziell 4.0 International (CC BY-NC 4.0)
@@ -38,5 +38,7 @@ Enthaltene fremde Software:
 
 Musik: Volkslieder und Werke von Beethoven, Brahms, Chopin und Schulz, gemeinfrei, vom Spiel erzeugt.
 
-Modelle und Oberflaechen im Outro: Poly Haven (https://polyhaven.com), CC0,
+Menschen und ihre Schatten: Koerpermodelle aus MakeHuman (https://www.makehumancommunity.org), CC0.
+
+Modelle und Oberflaechen in den Filmen: Poly Haven (https://polyhaven.com), CC0,
   darunter "Street Rat" von Sean Buckley.
